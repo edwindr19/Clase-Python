@@ -1,0 +1,29 @@
+import random  # Para generar el número aleatorio
+
+# Generamos un número aleatorio entre 1 y 15
+numero_secreto = random.randint(1, 15)
+
+# Variable para contar los intentos
+intentos = 0
+
+print("Bienvenido al juego de adivinar el número")
+print("He pensado un número entre 1 y 15. ¡Intenta adivinarlo!")
+
+# Bucle principal del juego
+while True:
+    # Solicitamos un número al usuario
+    intento = int(input("Introduce tu número: "))
+    
+    # Incrementamos el contador de intentos
+    intentos += 1
+
+    # Usamos condicionales para comparar
+    if intento == numero_secreto:
+        print(f"¡Correcto! El número era {numero_secreto}.")
+        print(f"Lo lograste en {intentos} intentos.")
+    elif intento < numero_secreto:
+        print("Demasiado bajo, intenta con un número más grande.")
+    else:
+        print("Demasiado alto, intenta con un número más pequeño.")
+        print(f"(El número generado por random es: {numero_secreto})")
+    print("Gracias por jugar")
